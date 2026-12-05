@@ -1,0 +1,111 @@
+# SONE: full description
+
+## English
+
+### What is SONE?
+
+SONE (Smart Solutions · Green Future) is a smart agriculture platform built for Morocco. It brings together satellite crop-health monitoring (nabtaai), precise weather covering more than 200 Moroccan cities, the list of approved phytosanitary products, daily market prices (AgriPrix), an encyclopedia of crops and pests (AGRI WIKI), an agricultural AI model (AgroSynth) and a personal library (Kitabi AI). The site is available in French, Arabic and English.
+
+### Our services
+
+- nabtaai: Monitor crop health via satellite (NDVI) (https://nabtaai.unfo-adminsiteweb.workers.dev/#top)
+- Precise Weather: Detailed weather forecasts for Moroccan cities (https://meteoprcise.agrimarocprecis.workers.dev/?lat=34.013&lon=-6.833)
+- Phytosanitary products: List of approved phytosanitary products (https://sonesolutions.tech/pesticides.html)
+- Kitabi AI: Storage space for your favorite content (https://kitabiai.unfo-adminsiteweb.workers.dev/)
+- AgriPrix: Latest prices for vegetables, fruits, grains and other agricultural products (https://agriprix.unfo-adminsiteweb.workers.dev/)
+- AGRI WIKI: Encyclopedia of agricultural plants and pests (https://agrowiki.agrimarocprecis.workers.dev/)
+- AgroSynth: Agricultural artificial intelligence model (https://ai.clubagritech.workers.dev/)
+
+### Frequently asked questions
+
+**What is SONE?**
+SONE is a Moroccan smart agriculture platform that brings together NDVI satellite analysis, precise weather, approved phytosanitary products, market prices and an agricultural AI model.
+
+**What services does SONE offer farmers?**
+SONE offers seven services: nabtaai (satellite crop monitoring), Precise Weather, Phytosanitary products, AgriPrix (agricultural prices), AGRI WIKI (crop and pest encyclopedia), AgroSynth (agricultural AI) and Kitabi AI (personal library).
+
+**What is NDVI and what is it used for?**
+NDVI (Normalized Difference Vegetation Index) is computed from satellite imagery. It measures vegetation vigor and health and helps spot water stress, disease or nutrient deficiency in fields early.
+
+**Does SONE cover all of Morocco?**
+The platform covers more than 200 Moroccan cities for weather and agricultural data, with data available 24/7.
+
+**Are agricultural prices kept up to date?**
+Yes. AgriPrix shows the latest prices for vegetables, fruits, grains and other agricultural products, updated daily.
+
+**Is the site available in Arabic?**
+Yes. SONE is available in French, Arabic (right-to-left layout) and English.
+
+## Français
+
+### Qu'est-ce que SONE ?
+
+SONE (Solutions Intelligentes · Avenir Vert) est une plateforme d'agriculture intelligente conçue pour le Maroc. Elle réunit au même endroit le suivi satellite de la santé des cultures (nabtaai), la météo précise (couvrant plus de 200 villes marocaines), la liste des produits phytosanitaires agréés, les prix quotidiens du marché (AgriPrix), une encyclopédie des cultures et des ravageurs (AGRI WIKI), un modèle d'IA agricole (AgroSynth) et une bibliothèque personnelle (Kitabi AI). Le site est disponible en français, en arabe et en anglais.
+
+### Nos services
+
+- nabtaai: Surveillance de la santé des cultures par satellite (NDVI) (https://nabtaai.unfo-adminsiteweb.workers.dev/#top)
+- Météo précise: Prévisions météorologiques détaillées pour les villes du Maroc (https://meteoprcise.agrimarocprecis.workers.dev/?lat=34.013&lon=-6.833)
+- Produits phytosanitaires: Liste des produits phytosanitaires agréés (https://sonesolutions.tech/pesticides.html)
+- Kitabi AI: Espace de stockage de vos contenus favoris (https://kitabiai.unfo-adminsiteweb.workers.dev/)
+- AgriPrix: Derniers prix des légumes, fruits, céréales et autres produits agricoles (https://agriprix.unfo-adminsiteweb.workers.dev/)
+- AGRI WIKI: Encyclopédie des cultures et des ravageurs (https://agrowiki.agrimarocprecis.workers.dev/)
+- AgroSynth: Modèle d'intelligence artificielle agricole (https://ai.clubagritech.workers.dev/)
+
+### Questions fréquentes
+
+**Qu'est-ce que SONE ?**
+SONE est une plateforme marocaine d'agriculture intelligente qui regroupe l'analyse satellite NDVI, la météo précise, les produits phytosanitaires agréés, les prix du marché et un modèle d'IA agricole.
+
+**Quels services SONE propose-t-il aux agriculteurs ?**
+SONE propose sept services : nabtaai (suivi satellite des cultures), Météo précise, Produits phytosanitaires, AgriPrix (prix des produits agricoles), AGRI WIKI (encyclopédie des cultures et ravageurs), AgroSynth (IA agricole) et Kitabi AI (bibliothèque personnelle).
+
+**Qu'est-ce que le NDVI et à quoi sert-il ?**
+Le NDVI (indice de végétation par différence normalisée) est calculé à partir d'images satellite. Il mesure la vigueur et la santé de la végétation et permet de repérer tôt un stress hydrique, une maladie ou une carence sur les parcelles.
+
+**SONE couvre-t-il tout le Maroc ?**
+La plateforme couvre plus de 200 villes marocaines pour le suivi météo et les données agricoles, avec des données disponibles 24h/24.
+
+**Les prix agricoles sont-ils mis à jour ?**
+Oui. AgriPrix affiche les derniers prix des légumes, fruits, céréales et autres produits agricoles, mis à jour quotidiennement.
+
+**Le site est-il disponible en arabe ?**
+Oui. SONE est disponible en français, en arabe (avec affichage de droite à gauche) et en anglais.
+
+## العربية
+
+### ما هي SONE؟
+
+SONE (حلول ذكية · مستقبل أخضر) منصة للزراعة الذكية مصممة للمغرب. تجمع في مكان واحد مراقبة صحة المحاصيل عبر الأقمار الصناعية (nabtaai)، والطقس الدقيق الذي يغطي أكثر من 200 مدينة مغربية، وقائمة المنتجات الصحية النباتية المعتمدة، وأسعار السوق اليومية (AgriPrix)، وموسوعة للنباتات والآفات (AGRI WIKI)، ونموذج ذكاء اصطناعي زراعي (AgroSynth)، ومكتبة شخصية (Kitabi AI). الموقع متاح بالعربية والفرنسية والإنجليزية.
+
+### خدماتنا
+
+- nabtaai: مراقبة صحة المحاصيل عبر الأقمار الصناعية (NDVI) (https://nabtaai.unfo-adminsiteweb.workers.dev/#top)
+- الطقس الدقيق: توقعات جوية دقيقة لمدن المغرب (https://meteoprcise.agrimarocprecis.workers.dev/?lat=34.013&lon=-6.833)
+- المنتجات الصحية النباتية: قائمة المنتجات الصحية النباتية المعتمدة (https://sonesolutions.tech/pesticides.html)
+- Kitabi AI: تخزين المحتوى المفضل (https://kitabiai.unfo-adminsiteweb.workers.dev/)
+- AgriPrix: أحدث أسعار الخضروات والفواكه والحبوب والمنتجات الزراعية (https://agriprix.unfo-adminsiteweb.workers.dev/)
+- AGRI WIKI: موسوعة النباتات والآفات الزراعية (https://agrowiki.agrimarocprecis.workers.dev/)
+- AgroSynth: نموذج ذكاء اصطناعي زراعي (https://ai.clubagritech.workers.dev/)
+
+### الأسئلة الشائعة
+
+**ما هي SONE؟**
+SONE منصة مغربية للزراعة الذكية تجمع بين تحليل الأقمار الصناعية NDVI، والطقس الدقيق، والمنتجات الصحية النباتية المعتمدة، وأسعار السوق، ونموذج ذكاء اصطناعي زراعي.
+
+**ما الخدمات التي تقدمها SONE للفلاحين؟**
+تقدم SONE سبع خدمات: nabtaai لمراقبة المحاصيل بالأقمار الصناعية، والطقس الدقيق، والمنتجات الصحية النباتية، وAgriPrix لأسعار المنتجات الزراعية، وAGRI WIKI موسوعة النباتات والآفات، وAgroSynth للذكاء الاصطناعي الزراعي، وKitabi AI المكتبة الشخصية.
+
+**ما هو مؤشر NDVI وما فائدته؟**
+مؤشر NDVI (مؤشر الغطاء النباتي الطبيعي) يُحسب من صور الأقمار الصناعية، ويقيس قوة النبات وصحته، ويساعد على اكتشاف الإجهاد المائي أو الأمراض أو نقص العناصر في الحقول مبكرًا.
+
+**هل تغطي SONE كل المغرب؟**
+تغطي المنصة أكثر من 200 مدينة مغربية في خدمات الطقس والبيانات الزراعية، مع بيانات متاحة على مدار الساعة.
+
+**هل أسعار المنتجات الزراعية محدّثة؟**
+نعم. يعرض AgriPrix أحدث أسعار الخضروات والفواكه والحبوب والمنتجات الزراعية ويُحدَّث يوميًا.
+
+**هل الموقع متاح بالعربية؟**
+نعم. تتوفر SONE بالعربية (بواجهة من اليمين إلى اليسار) والفرنسية والإنجليزية.
+
+Contact: info@sonesolutions.tech · Morocco

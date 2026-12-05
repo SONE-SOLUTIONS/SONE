@@ -1,0 +1,24 @@
+# SONE
+
+> SONE (Solutions Intelligentes · Avenir Vert) is a smart agriculture platform for Morocco. It combines NDVI satellite crop monitoring, precise weather for 200+ Moroccan cities, approved phytosanitary products, daily agricultural market prices, an agricultural encyclopedia and an agricultural AI model. Available in French, Arabic and English.
+
+## Pages
+- [Home (FR)](https://sonesolutions.tech/) · [Accueil, À propos](https://sonesolutions.tech/a-propos) · [FAQ](https://sonesolutions.tech/faq)
+- [Home (AR)](https://sonesolutions.tech/ar) · [من نحن](https://sonesolutions.tech/ar-about) · [الأسئلة الشائعة](https://sonesolutions.tech/ar-faq)
+- [Home (EN)](https://sonesolutions.tech/en) · [About](https://sonesolutions.tech/en-about) · [FAQ](https://sonesolutions.tech/en-faq)
+
+## Services
+- [nabtaai](https://nabtaai.unfo-adminsiteweb.workers.dev/#top): Monitor crop health via satellite (NDVI)
+- [Precise Weather](https://meteoprcise.agrimarocprecis.workers.dev/?lat=34.013&lon=-6.833): Detailed weather forecasts for Moroccan cities
+- [Phytosanitary products](https://sonesolutions.tech/pesticides.html): List of approved phytosanitary products
+- [Kitabi AI](https://kitabiai.unfo-adminsiteweb.workers.dev/): Storage space for your favorite content
+- [AgriPrix](https://agriprix.unfo-adminsiteweb.workers.dev/): Latest prices for vegetables, fruits, grains and other agricultural products
+- [AGRI WIKI](https://agrowiki.agrimarocprecis.workers.dev/): Encyclopedia of agricultural plants and pests
+- [AgroSynth](https://ai.clubagritech.workers.dev/): Agricultural artificial intelligence model
+
+## Full details
+- [llms-full.txt](https://sonesolutions.tech/llms-full.txt): complete description and FAQ in plain text
+
+## Contact
+- Email: info@sonesolutions.tech
+- Country: Morocco

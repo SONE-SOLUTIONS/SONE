@@ -1,12 +1,10 @@
-<!DOCTYPE html>
-<html lang="fr" dir="ltr">
-<head>
+<html lang="fr" dir="ltr"><head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
     <title>SONE | Plateforme intégrée pour une agriculture intelligente</title>
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=JetBrains+Mono:wght@400;500&family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&amp;family=JetBrains+Mono:wght@400;500&amp;family=Cairo:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
     <meta name="theme-color" content="#0A1A12">
 
     <style>
@@ -112,8 +110,8 @@ h1,h2,h3,h4{font-family:'Bricolage Grotesque','Cairo',sans-serif}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
     </style>
 </head>
-<body>
-<div id="progress" aria-hidden="true"></div><div id="cursor" aria-hidden="true"></div>
+<body style="direction: ltr;">
+<div id="progress" aria-hidden="true" style="transform: scaleX(0.0893683);"></div><div id="cursor" aria-hidden="true" style="opacity: 1; transform: translate(190px, 57px) translate(-50%, -50%);"></div>
 
     <!-- ===== HEADER ===== -->
     <header class="header scrolled" id="header">
@@ -145,12 +143,25 @@ h1,h2,h3,h4{font-family:'Bricolage Grotesque','Cairo',sans-serif}
 
     <!-- ===== BOUTONS RAPIDES (générés par JS) ===== -->
     <div class="quick-buttons">
-        <div class="quick-buttons-container" id="quickButtons"></div>
+        <div class="quick-buttons-container" id="quickButtons">
+                    <a href="#home" class="quick-btn"><i class="fas fa-home"></i> Accueil</a>
+                
+                    <a href="#services" class="quick-btn"><i class="fas fa-cogs"></i> Services</a>
+                
+                    <a href="https://kitabiai.unfo-adminsiteweb.workers.dev/" class="quick-btn"><i class="fas fa-book"></i> Kitabi AI</a>
+                
+                    <a href="ndvi.html" class="quick-btn"><i class="fas fa-satellite"></i> NDVI</a>
+                
+                    <a href="https://meteoprcise.agrimarocprecis.workers.dev/?lat=34.013&lon=-6.833" class="quick-btn"><i class="fas fa-cloud-sun"></i> Météo</a>
+                
+                    <a href="pesticides.html" class="quick-btn"><i class="fas fa-bug"></i> Phytosanitaires</a>
+                
+                </div>
     </div>
 
     <!-- ===== HERO ===== -->
     <section class="hero" id="home">
-        <img class="hero-bg" id="heroBg" src="https://www.hellio.com/hubfs/Blog%20Corporate%20-%20Images/elevage-bovin-vaches-champs-agriculture-coucher-soleil.jpeg" alt="" style="opacity: 0.45;">
+        <img class="hero-bg" id="heroBg" src="https://www.mapleleaffoods.com/fr/wp-content/uploads/sites/7/2025/04/MLF-RegenerativeAgriculture-Cover.jpg" alt="" style="opacity: 0.45;">
         <div class="hero-inner">
             <div class="hero-content">
                 <span class="hero-badge" id="hero-badge"><i class="fas fa-leaf"></i> Révolution agricole 4.0</span>
@@ -175,7 +186,89 @@ h1,h2,h3,h4{font-family:'Bricolage Grotesque','Cairo',sans-serif}
             <p id="services-desc">Nous vous offrons une gamme complète de services agricoles intelligents</p>
         </div>
         <!-- Les cartes sont générées par JavaScript (voir cardData) -->
-        <div class="services-grid" id="servicesGrid"></div>
+        <div class="services-grid" id="servicesGrid">
+                    <a href="https://nabtaai.unfo-adminsiteweb.workers.dev/#top" class="service-card">
+                        <div class="card-media">
+                            <img class="service-img contain" src="https://sone-solutions.github.io/SONE/nabtaai%20LOGO.webp" alt="" loading="lazy">
+                            <div class="service-icon logo"><img src="https://sone-solutions.github.io/SONE/nabtaai%20LOGO.webp" alt=""></div>
+                        </div>
+                        <div class="card-body">
+                            <h3>nabtaai</h3>
+                            <p>Surveillance de la santé des cultures par satellite</p>
+                            <span class="service-tag">Haute précision</span>
+                        </div>
+                    </a>
+                
+                    <a href="https://meteoprcise.agrimarocprecis.workers.dev/?lat=34.013&lon=-6.833" class="service-card">
+                        <div class="card-media">
+                            <img class="service-img" src="https://raw.githubusercontent.com/SONE-SOLUTIONS/SONE/refs/heads/main/M%C3%A9t%C3%A9opr%C3%A9cise.jpg" alt="" loading="lazy">
+                            <div class="service-icon"><i class="fas fa-cloud-sun"></i></div>
+                        </div>
+                        <div class="card-body">
+                            <h3>Météo précise</h3>
+                            <p>Prévisions météorologiques détaillées</p>
+                            <span class="service-tag">Mise à jour instantanée</span>
+                        </div>
+                    </a>
+                
+                    <a href="pesticides.html" class="service-card">
+                        <div class="card-media">
+                            <img class="service-img" src="https://raw.githubusercontent.com/SONE-SOLUTIONS/SONE/refs/heads/main/Phytosanitaires.jpg" alt="" loading="lazy">
+                            <div class="service-icon"><i class="fas fa-bug"></i></div>
+                        </div>
+                        <div class="card-body">
+                            <h3>Produits phytosanitaires</h3>
+                            <p>Liste des produits agréés</p>
+                            <span class="service-tag">Certifié</span>
+                        </div>
+                    </a>
+                
+                    <a href="https://kitabiai.unfo-adminsiteweb.workers.dev/" class="service-card">
+                        <div class="card-media">
+                            <img class="service-img contain" src="https://sone-solutions.github.io/SONE/kitabiai%20LOGO.png" alt="" loading="lazy">
+                            <div class="service-icon logo"><img src="https://sone-solutions.github.io/SONE/kitabiai%20LOGO.png" alt=""></div>
+                        </div>
+                        <div class="card-body">
+                            <h3>Kitabi AI</h3>
+                            <p>Espace de stockage de vos contenus favoris</p>
+                            <span class="service-tag">Bibliothèque personnelle</span>
+                        </div>
+                    </a>
+                
+                    <a href="https://agriprix.unfo-adminsiteweb.workers.dev/" class="service-card" target="_blank">
+                        <div class="card-media">
+                            <img class="service-img" src="https://sone-solutions.github.io/SONE/AgriPrix%20LOGO.png" alt="" loading="lazy">
+                            <div class="service-icon"><i class="fas fa-basket-shopping"></i></div>
+                        </div>
+                        <div class="card-body">
+                            <h3>AgriPrix</h3>
+                            <p>Derniers prix des légumes, fruits, céréales et autres produits agricoles</p>
+                            <span class="service-tag">Mis à jour quotidiennement</span>
+                        </div>
+                    </a>
+                    <a href="https://agrowiki.agrimarocprecis.workers.dev/" class="service-card" target="_blank">
+                        <div class="card-media">
+                            <img class="service-img contain" src="https://raw.githubusercontent.com/SONE-SOLUTIONS/SONE/refs/heads/main/LOGO%20AGROWIKI.jpg" alt="AGRI WIKI" loading="lazy">
+                            <div class="service-icon logo"><img src="https://raw.githubusercontent.com/SONE-SOLUTIONS/SONE/refs/heads/main/LOGO%20AGROWIKI.jpg" alt=""></div>
+                        </div>
+                        <div class="card-body">
+                            <h3>AGRI WIKI</h3>
+                            <p>Encyclopédie des cultures et des ravageurs</p>
+                            <span class="service-tag">Arabe et français</span>
+                        </div>
+                    </a>
+                    <a href="https://ai.clubagritech.workers.dev/" class="service-card" target="_blank">
+                        <div class="card-media">
+                            <img class="service-img" src="https://agro-synth.github.io/AgroSynth/1000007537.jpg" alt="AgroSynth" loading="lazy">
+                            <div class="service-icon"><i class="fas fa-robot"></i></div>
+                        </div>
+                        <div class="card-body">
+                            <h3>AgroSynth</h3>
+                            <p>Modèle d'intelligence artificielle agricole</p>
+                            <span class="service-tag">IA agricole</span>
+                        </div>
+                    </a>
+                </div>
     </section>
 
     <!-- ===== FOOTER ===== -->
@@ -200,12 +293,9 @@ h1,h2,h3,h4{font-family:'Bricolage Grotesque','Cairo',sans-serif}
             </div>
             <div class="footer-col">
                 <h4 id="footer-services-title">Nos services</h4>
-                <a href="agri-manager.html" id="footer-serv1">Gestionnaire agricole</a>
                 <a href="https://nabtaai.unfo-adminsiteweb.workers.dev/#top" id="footer-serv2">nabtaai</a>
-                <a href="weather.html" id="footer-serv3">Météo précise</a>
+                <a href="https://meteoprcise.agrimarocprecis.workers.dev/?lat=34.013&lon=-6.833" id="footer-serv3">Météo précise</a>
                 <a href="https://agriprix.unfo-adminsiteweb.workers.dev/" target="_blank" id="footer-serv4">AgriPrix</a>
-                <a href="sone.html" id="footer-serv5">Espace SONE</a>
-                <a href="agrinet.html" id="footer-serv6">Réseau AGRI NET</a>
             </div>
             <div class="footer-col">
                 <h4 id="footer-contact-title">Contactez-nous</h4>
@@ -244,32 +334,13 @@ h1,h2,h3,h4{font-family:'Bricolage Grotesque','Cairo',sans-serif}
                     desc: "Nous vous offrons une gamme complète de services agricoles intelligents"
                 },
                 cards: [
-                    { name: "Gestionnaire agricole", desc: "Système intégré de gestion des exploitations agricoles", tag: "Système complet" },
-                    { name: "Identification des plantes", desc: "Reconnaissez les plantes grâce à l'intelligence artificielle", tag: "Gratuit" },
                     { name: "nabtaai", desc: "Surveillance de la santé des cultures par satellite", tag: "Haute précision" },
-                    { name: "Cartographie des maladies", desc: "Détection précoce des infections agricoles", tag: "Alerte précoce" },
                     { name: "Météo précise", desc: "Prévisions météorologiques détaillées", tag: "Mise à jour instantanée" },
                     { name: "Produits phytosanitaires", desc: "Liste des produits agréés", tag: "Certifié" },
-                    { name: "Équipements agricoles", desc: "Machines et tracteurs dernière génération", tag: "Haute qualité" },
-                    { name: "Engrais agricoles", desc: "Engrais organiques et chimiques", tag: "Diversifié" },
-                    { name: "Actualités du secteur", desc: "Dernières nouvelles agricoles", tag: "Dernières infos" },
-                    { name: "Cours agricoles", desc: "Formations avec certificats reconnus", tag: "Certificat officiel" },
-                    { name: "Offres des entreprises", desc: "Opportunités de carrière dans les entreprises", tag: "Offres d'emploi" },
-                    { name: "Demandes d'emploi", desc: "Chercheurs d'emploi dans le secteur agricole", tag: "Candidats" },
-                    { name: "Demandes de formation", desc: "Stages et formations pratiques", tag: "Formation terrain" },
-                    { name: "Marché agricole", desc: "Achetez et vendez vos produits", tag: "Achat / Vente" },
                     { name: "Kitabi AI", desc: "Espace de stockage de vos contenus favoris", tag: "Bibliothèque personnelle" },
-                    { name: "Agri AI", desc: "Assistant intelligent basé sur l'IA", tag: "Aide immédiate" },
-                    { name: "Heures de soleil", desc: "Horaires du lever et coucher du soleil", tag: "Horaires précis" },
-                    { name: "SONE AGRI DATA", desc: "Plateforme d'analyse de données agricoles intelligentes", tag: "Données précises" },
-                    { name: "SONE SOL", desc: "Solutions intelligentes pour l'analyse du sol et des cultures", tag: "Analyse précise" },
-                    { name: "Élevage", desc: "Guide des catégories animales", tag: "Prix compétitifs" },
-                    { name: "Espace SONE", desc: "Gestion des espaces agricoles", tag: "Cartes interactives" },
-                    { name: "Réseau AGRI NET", desc: "Réseau social agricole", tag: "Rejoignez gratuitement" },
-                    { name: "Vérificateur d'engrais", desc: "Déterminez la compatibilité des engrais avec vos cultures et sols", tag: "Analyse précise" },
-                    { name: "Calculateur de débit", desc: "Calculez les doses optimales de produits chimiques par surface et culture", tag: "Haute précision" },
-                    { name: "Consultation agricole", desc: "Service de conseil intelligent pour améliorer la productivité", tag: "Conseils professionnels" },
-                    { name: "AgriPrix", desc: "Derniers prix des légumes, fruits, céréales et autres produits agricoles", tag: "Mis à jour quotidiennement" }
+                    { name: "AgriPrix", desc: "Derniers prix des légumes, fruits, céréales et autres produits agricoles", tag: "Mis à jour quotidiennement" },
+                    { name: "AGRI WIKI", desc: "Encyclopédie des cultures et des ravageurs", tag: "Arabe et français" },
+                    { name: "AgroSynth", desc: "Modèle d'intelligence artificielle agricole", tag: "IA agricole" }
                 ],
                 footer: {
                     title: "SONE",
@@ -279,7 +350,7 @@ h1,h2,h3,h4{font-family:'Bricolage Grotesque','Cairo',sans-serif}
                     contact: "Contactez-nous",
                     copyright: "© 2026 SONE - Tous droits réservés | SOLUTIONS INTELLIGENTES · AVENIR VERT"
                 },
-                quickButtons: ["Accueil", "Services", "Gestionnaire", "Marché", "Kitabi AI", "NDVI", "Maladies", "Météo", "Phytosanitaires", "Équipements", "Engrais", "Actualités", "Cours", "Offres", "Emploi", "Formation", "AgriTech", "Élevage", "Espace SONE", "AGRI NET"]
+                quickButtons: ["Accueil", "Services", "Kitabi AI", "NDVI", "Météo", "Phytosanitaires"]
             },
             ar: {
                 tagline: "حلول ذكية · مستقبل أخضر",
@@ -297,32 +368,13 @@ h1,h2,h3,h4{font-family:'Bricolage Grotesque','Cairo',sans-serif}
                     desc: "نقدم لك مجموعة متكاملة من الخدمات الزراعية الذكية"
                 },
                 cards: [
-                    { name: "مدبر زراعي", desc: "النظام المتكامل لتدبير الضيعات الفلاحية", tag: "نظام متكامل" },
-                    { name: "معرف النباتات", desc: "تعرف على النباتات بالذكاء الاصطناعي", tag: "مجاني" },
                     { name: "nabtaai", desc: "مراقبة صحة المحاصيل عبر الأقمار", tag: "دقة عالية" },
-                    { name: "خريطة الأمراض", desc: "رصد الإصابات الزراعية", tag: "إنذار مبكر" },
                     { name: "الطقس الدقيق", desc: "توقعات جوية دقيقة", tag: "تحديث فوري" },
                     { name: "المنتجات الصحية النباتية", desc: "قائمة المنتجات المعتمدة", tag: "معتمد" },
-                    { name: "المعدات الفلاحية", desc: "أحدث المعدات والجرارات", tag: "جودة عالية" },
-                    { name: "الأسمدة الزراعية", desc: "أسمدة عضوية وكيميائية", tag: "متنوع" },
-                    { name: "أخبار القطاع", desc: "آخر المستجدات الفلاحية", tag: "مستجدات" },
-                    { name: "دورات زراعية", desc: "دورات مع شهادات معتمدة", tag: "شهادة معتمدة" },
-                    { name: "عروض الشركات", desc: "فرص عمل في الشركات", tag: "فرص عمل" },
-                    { name: "طلبات العمل", desc: "باحثون عن عمل في القطاع الفلاحي", tag: "باحثون" },
-                    { name: "طلبات التدريب", desc: "باحثون عن تدريب", tag: "تدريب ميداني" },
-                    { name: "سوق الفلاحة", desc: "منصة للبيع والشراء", tag: "بيع وشراء" },
                     { name: "Kitabi AI", desc: "تخزين المحتوى المفضل", tag: "مكتبة شخصية" },
-                    { name: "Agri AI", desc: "مساعد ذكي بالذكاء الاصطناعي", tag: "دعم فوري" },
-                    { name: "أوقات الشروق", desc: "مواعيد شروق وغروب الشمس", tag: "مواعيد دقيقة" },
-                    { name: "SONE AGRI DATA", desc: "منصة تحليل البيانات الفلاحية الذكية", tag: "بيانات دقيقة" },
-                    { name: "SONE SOL", desc: "حلول ذكية لتحليل التربة والمحاصيل", tag: "تحليل دقيق" },
-                    { name: "قطاع حيواني", desc: "دليل الثروة الحيوانية", tag: "أسعار تنافسية" },
-                    { name: "مساحة SONE", desc: "إدارة المساحات الزراعية", tag: "خرائط تفاعلية" },
-                    { name: "شبكة AGRI NET", desc: "شبكة تواصل زراعية", tag: "انضم مجاناً" },
-                    { name: "مدقق الأسمدة", desc: "تحديد مدى توافق الأسمدة مع المحاصيل والتربة", tag: "تحليل دقيق" },
-                    { name: "حاسبة التدفق", desc: "حساب الجرعات المثالية للمنتجات الكيميائية", tag: "دقة عالية" },
-                    { name: "الاستشارة الفلاحية", desc: "خدمة استشارية ذكية لتحسين الإنتاجية", tag: "استشارات مهنية" },
-                    { name: "AgriPrix", desc: "أحدث أسعار الخضروات، الفواكه، الحبوب والمنتجات الزراعية", tag: "تحديث يومي" }
+                    { name: "AgriPrix", desc: "أحدث أسعار الخضروات، الفواكه، الحبوب والمنتجات الزراعية", tag: "تحديث يومي" },
+                    { name: "AGRI WIKI", desc: "موسوعة النباتات والآفات الزراعية", tag: "بالعربية والفرنسية" },
+                    { name: "AgroSynth", desc: "نموذج ذكاء اصطناعي زراعي", tag: "ذكاء اصطناعي" }
                 ],
                 footer: {
                     title: "SONE",
@@ -332,7 +384,7 @@ h1,h2,h3,h4{font-family:'Bricolage Grotesque','Cairo',sans-serif}
                     contact: "اتصل بنا",
                     copyright: "© 2026 SONE - جميع الحقوق محفوظة | حلول ذكية · مستقبل أخضر"
                 },
-                quickButtons: ["الرئيسية", "الخدمات", "مدبر", "سوق", "Kitabi AI", "NDVI", "أمراض", "طقس", "مبيدات", "معدات", "أسمدة", "أخبار", "دورات", "عروض", "عمل", "تدريب", "تكنو", "حيواني", "مساحة SONE", "AGRI NET"]
+                quickButtons: ["الرئيسية", "الخدمات", "Kitabi AI", "NDVI", "طقس", "مبيدات"]
             },
             en: {
                 tagline: "SMART SOLUTIONS · GREEN FUTURE",
@@ -350,32 +402,13 @@ h1,h2,h3,h4{font-family:'Bricolage Grotesque','Cairo',sans-serif}
                     desc: "We offer a complete range of smart agricultural services"
                 },
                 cards: [
-                    { name: "Agricultural Manager", desc: "Integrated management system for farms", tag: "Complete system" },
-                    { name: "Plant Identifier", desc: "Identify plants using artificial intelligence", tag: "Free" },
                     { name: "nabtaai", desc: "Monitor crop health via satellite", tag: "High precision" },
-                    { name: "Disease Mapping", desc: "Early detection of agricultural infections", tag: "Early alert" },
                     { name: "Precise Weather", desc: "Detailed weather forecasts", tag: "Instant update" },
                     { name: "Phytosanitary products", desc: "List of approved products", tag: "Certified" },
-                    { name: "Agricultural Equipment", desc: "Latest machines and tractors", tag: "High quality" },
-                    { name: "Agricultural Fertilizers", desc: "Organic and chemical fertilizers", tag: "Diverse" },
-                    { name: "Sector News", desc: "Latest agricultural news", tag: "Latest info" },
-                    { name: "Agricultural Courses", desc: "Courses with recognized certificates", tag: "Official certificate" },
-                    { name: "Company Offers", desc: "Career opportunities in companies", tag: "Job offers" },
-                    { name: "Job Applications", desc: "Job seekers in the agricultural sector", tag: "Candidates" },
-                    { name: "Training Applications", desc: "Practical internships and training", tag: "Field training" },
-                    { name: "Agricultural Market", desc: "Buy and sell your products", tag: "Buy / Sell" },
                     { name: "Kitabi AI", desc: "Storage space for your favorite content", tag: "Personal library" },
-                    { name: "Agri AI", desc: "Smart assistant based on AI", tag: "Immediate help" },
-                    { name: "Sun Times", desc: "Sunrise and sunset times", tag: "Precise times" },
-                    { name: "SONE AGRI DATA", desc: "Smart agricultural data analysis platform", tag: "Precise data" },
-                    { name: "SONE SOL", desc: "Smart solutions for soil and crop analysis", tag: "Precise analysis" },
-                    { name: "Livestock", desc: "Guide to animal categories", tag: "Competitive prices" },
-                    { name: "SONE Space", desc: "Agricultural space management", tag: "Interactive maps" },
-                    { name: "AGRI NET Network", desc: "Agricultural social network", tag: "Join for free" },
-                    { name: "Fertilizer Checker", desc: "Determine fertilizer compatibility with crops and soil", tag: "Precise analysis" },
-                    { name: "Flow Calculator", desc: "Calculate optimal chemical product doses by area and crop", tag: "High precision" },
-                    { name: "Agricultural Consulting", desc: "Smart consulting service to improve productivity", tag: "Professional advice" },
-                    { name: "AgriPrix", desc: "Latest prices for vegetables, fruits, grains and other agricultural products", tag: "Updated daily" }
+                    { name: "AgriPrix", desc: "Latest prices for vegetables, fruits, grains and other agricultural products", tag: "Updated daily" },
+                    { name: "AGRI WIKI", desc: "Encyclopedia of agricultural plants and pests", tag: "Arabic and French" },
+                    { name: "AgroSynth", desc: "Agricultural artificial intelligence model", tag: "Agri AI model" }
                 ],
                 footer: {
                     title: "SONE",
@@ -385,7 +418,7 @@ h1,h2,h3,h4{font-family:'Bricolage Grotesque','Cairo',sans-serif}
                     contact: "Contact us",
                     copyright: "© 2026 SONE - All rights reserved | SMART SOLUTIONS · GREEN FUTURE"
                 },
-                quickButtons: ["Home", "Services", "Manager", "Market", "Kitabi AI", "NDVI", "Diseases", "Weather", "Pesticides", "Equipment", "Fertilizers", "News", "Courses", "Offers", "Jobs", "Training", "AgriTech", "Livestock", "SONE Space", "AGRI NET"]
+                quickButtons: ["Home", "Services", "Kitabi AI", "NDVI", "Weather", "Pesticides"]
             }
         };
 
@@ -408,32 +441,13 @@ h1,h2,h3,h4{font-family:'Bricolage Grotesque','Cairo',sans-serif}
         //  DONNÉES DES CARTES (images + liens)
         // ============================================================
         const cardData = [
-            { href: "agri-manager.html", img: "https://sone-solutions.github.io/SONE/Espace%20SONE.webp", icon: "fa-chalkboard-user", key: 0 },
-            { href: "plant-identifier.html", img: "https://sone-solutions.github.io/SONE/Identificateur%20de%20plantes.webp", icon: "fa-leaf", key: 1 },
-            { href: NABTAAI_URL, img: NABTAAI_CARD, iconImg: NABTAAI_ICON, contain: true, icon: "fa-satellite", key: 2 },
-            { href: "disease.html", img: "https://sone-solutions.github.io/SONE/Syst%C3%A8me%20d%E2%80%99alerte%20pr%C3%A9coce%20des%20maladies%20agricoles.webp", icon: "fa-biohazard", key: 3 },
-            { href: "weather.html", img: "https://sone-solutions.github.io/SONE/syst%C3%A8me%20d%E2%80%99alerte%20climatique%20intelligent.webp", icon: "fa-cloud-sun", key: 4 },
-            { href: "pesticides.html", img: "https://sone-solutions.github.io/SONE/PRODUITS%20PHYTOSANITAIRES.webp", icon: "fa-bug", key: 5 },
-            { href: "equipment.html", img: "https://sone-solutions.github.io/SONE/EQUIPEMENTS%20AGRICOLES.jpg", icon: "fa-tractor", key: 6 },
-            { href: "fertilizers.html", img: "https://sone-solutions.github.io/SONE/engrais%20agricoles.webp", icon: "fa-leaf", key: 7 },
-            { href: "news.html", img: "https://sone-solutions.github.io/SONE/ACTUALIT%C3%89S%20DU%20SECTEUR%20AGRICOLE.webp", icon: "fa-newspaper", key: 8 },
-            { href: "courses.html", img: "https://sone-solutions.github.io/SONE/FORMATIOMS%20AGRICOLES.jpg", icon: "fa-graduation-cap", key: 9 },
-            { href: "offers.html", img: "https://sone-solutions.github.io/SONE/OFFRES%20DES%20ENTREPRISES.webp", icon: "fa-building", key: 10 },
-            { href: "jobs.html", img: "https://sone-solutions.github.io/SONE/Plateforme%20d'emploi.jpg", icon: "fa-briefcase", key: 11 },
-            { href: "trainings.html", img: "https://sone-solutions.github.io/SONE/Demandes%20de%20formation.webp", icon: "fa-chalkboard-user", key: 12 },
-            { href: "market.html", img: "https://sone-solutions.github.io/SONE/March%C3%A9%20agricole%20marocain.webp", icon: "fa-store", key: 13 },
-            { href: "https://kitabiai.unfo-adminsiteweb.workers.dev/", img: KITABI_CARD, iconImg: KITABI_ICON, contain: true, icon: "fa-book", key: 14 },
-            { href: "agri-ai.html", img: "https://sone-solutions.github.io/SONE/IA%20au%20Service%20de%20l'Agriculture%20Marocaine.webp", icon: "fa-robot", key: 15 },
-            { href: "sun-times.html", img: "https://sone-solutions.github.io/SONE/informations%20solaires.webp", icon: "fa-sun", key: 16 },
-            { href: "agritech.html", img: "https://sone-solutions.github.io/SONE/base%20de%20donn%C3%A9es%20des%20plantes.webp", icon: "fa-microchip", key: 17 },
-            { href: "sone-sol.html", img: "https://sone-solutions.github.io/SONE/SONE%20SOL.png", icon: "fa-seedling", key: 18 },
-            { href: "livestock.html", img: "https://sone-solutions.github.io/SONE/Cat%C3%A9gories%20animales.webp", icon: "fa-paw", key: 19 },
-            { href: "sone.html", img: "https://sone-solutions.github.io/SONE/solutions%20IoT%20pour%20l'agriculture.webp", icon: "fa-microchip", key: 20 },
-            { href: "agrinet.html", img: "https://sone-solutions.github.io/SONE/AGRI%20NET.webp", icon: "fa-network-wired", key: 21 },
-            { href: "https://sone-solutions.github.io/SONE/fertilizer-compatibility.html", img: "https://sone-solutions.github.io/SONE/V%C3%89RIFICATEUR%20D%E2%80%99ENGRAIS.webp", icon: "fa-flask", key: 22, target: "_blank" },
-            { href: "https://sone-solutions.github.io/pesticide-calculator.html", img: "https://sone-solutions.github.io/SONE/calculer%20le%20d%C3%A9bit%20de%20produit%20chimique.webp", icon: "fa-calculator", key: 23, target: "_blank" },
-            { href: "https://sone-solutions.github.io/SONE/consultation%20agricole.html", img: "https://sone-solutions.github.io/SONE/consultation%20agricole.webp", icon: "fa-handshake", key: 24, target: "_blank" },
-            { href: "https://agriprix.unfo-adminsiteweb.workers.dev/", img: AGRIPRIX_CARD, icon: "fa-basket-shopping", key: 25, target: "_blank" }
+            { href: NABTAAI_URL, img: NABTAAI_CARD, iconImg: NABTAAI_ICON, contain: true, icon: "fa-satellite", key: 0 },
+            { href: "https://meteoprcise.agrimarocprecis.workers.dev/?lat=34.013&lon=-6.833", img: "https://raw.githubusercontent.com/SONE-SOLUTIONS/SONE/refs/heads/main/M%C3%A9t%C3%A9opr%C3%A9cise.jpg", icon: "fa-cloud-sun", key: 1 },
+            { href: "pesticides.html", img: "https://raw.githubusercontent.com/SONE-SOLUTIONS/SONE/refs/heads/main/Phytosanitaires.jpg", icon: "fa-bug", key: 2 },
+            { href: "https://kitabiai.unfo-adminsiteweb.workers.dev/", img: KITABI_CARD, iconImg: KITABI_ICON, contain: true, icon: "fa-book", key: 3 },
+            { href: "https://agriprix.unfo-adminsiteweb.workers.dev/", img: AGRIPRIX_CARD, icon: "fa-basket-shopping", key: 4, target: "_blank" },
+            { href: "https://agrowiki.agrimarocprecis.workers.dev/", img: "https://raw.githubusercontent.com/SONE-SOLUTIONS/SONE/refs/heads/main/LOGO%20AGROWIKI.jpg", iconImg: "https://raw.githubusercontent.com/SONE-SOLUTIONS/SONE/refs/heads/main/LOGO%20AGROWIKI.jpg", contain: true, icon: "fa-book-open", key: 5, target: "_blank" },
+            { href: "https://ai.clubagritech.workers.dev/", img: "https://agro-synth.github.io/AgroSynth/1000007537.jpg", icon: "fa-robot", key: 6, target: "_blank" }
         ];
 
         // ============================================================
@@ -476,12 +490,9 @@ h1,h2,h3,h4{font-family:'Bricolage Grotesque','Cairo',sans-serif}
             document.getElementById('footer-link-home').textContent = t.nav.home;
             document.getElementById('footer-link-services').textContent = t.nav.services;
             document.getElementById('footer-link-contact').textContent = t.nav.contact;
-            document.getElementById('footer-serv1').textContent = t.cards[0].name;
-            document.getElementById('footer-serv2').textContent = t.cards[2].name;
-            document.getElementById('footer-serv3').textContent = t.cards[4].name;
-            document.getElementById('footer-serv4').textContent = t.cards[25].name;
-            document.getElementById('footer-serv5').textContent = t.cards[20].name;
-            document.getElementById('footer-serv6').textContent = t.cards[21].name;
+            document.getElementById('footer-serv2').textContent = t.cards[0].name;
+            document.getElementById('footer-serv3').textContent = t.cards[1].name;
+            document.getElementById('footer-serv4').textContent = t.cards[4].name;
             document.getElementById('copyright').textContent = t.footer.copyright;
 
             document.querySelectorAll('.lang-btn').forEach(btn => {
@@ -518,8 +529,8 @@ h1,h2,h3,h4{font-family:'Bricolage Grotesque','Cairo',sans-serif}
 
         function renderQuickButtons(t) {
             const container = document.getElementById('quickButtons');
-            const icons = ['fa-home', 'fa-cogs', 'fa-chalkboard-user', 'fa-store', 'fa-book', 'fa-satellite', 'fa-biohazard', 'fa-cloud-sun', 'fa-bug', 'fa-tractor', 'fa-leaf', 'fa-newspaper', 'fa-graduation-cap', 'fa-building', 'fa-briefcase', 'fa-chalkboard-user', 'fa-microchip', 'fa-paw', 'fa-microchip', 'fa-network-wired'];
-            const links = ['#home', '#services', 'agri-manager.html', 'market.html', 'https://kitabiai.unfo-adminsiteweb.workers.dev/', 'ndvi.html', 'disease.html', 'weather.html', 'pesticides.html', 'equipment.html', 'fertilizers.html', 'news.html', 'courses.html', 'offers.html', 'jobs.html', 'trainings.html', 'agritech.html', 'livestock.html', 'sone.html', 'agrinet.html'];
+            const icons = ['fa-home', 'fa-cogs', 'fa-book', 'fa-satellite', 'fa-cloud-sun', 'fa-bug'];
+            const links = ['#home', '#services', 'https://kitabiai.unfo-adminsiteweb.workers.dev/', 'ndvi.html', 'https://meteoprcise.agrimarocprecis.workers.dev/?lat=34.013&lon=-6.833', 'pesticides.html'];
             container.innerHTML = '';
             t.quickButtons.forEach((label, i) => {
                 container.innerHTML += `
@@ -578,5 +589,7 @@ h1,h2,h3,h4{font-family:'Bricolage Grotesque','Cairo',sans-serif}
 addEventListener('scroll',function(){var h=document.documentElement.scrollHeight-innerHeight;bar.style.transform='scaleX('+(h>0?scrollY/h:0)+')'},{passive:true});
 if(matchMedia('(pointer:fine)').matches){addEventListener('mousemove',function(e){cur.style.opacity=1;cur.style.transform='translate('+e.clientX+'px,'+e.clientY+'px) translate(-50%,-50%)'})}})();
 </script>
-</body>
-</html>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;69b3f02d715646db9be6db63d9bab7bb&quot;,&quot;r&quot;:1,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<div id="__everbee_ai_host" style="color-scheme: initial; forced-color-adjust: initial; math-depth: initial; position-anchor: initial; text-size-adjust: initial; appearance: initial; color: initial; font: initial; font-palette: initial; font-synthesis: initial; position-area: initial; text-orientation: initial; text-rendering: initial; text-spacing-trim: initial; -webkit-font-smoothing: initial; -webkit-locale: initial; -webkit-text-orientation: initial; -webkit-writing-mode: initial; writing-mode: initial; zoom: initial; accent-color: initial; place-content: initial; place-items: initial; place-self: initial; alignment-baseline: initial; anchor-name: initial; anchor-scope: initial; animation-composition: initial; animation: initial; animation-trigger: initial; app-region: initial; aspect-ratio: initial; backdrop-filter: initial; backface-visibility: initial; background: initial; background-blend-mode: initial; baseline-shift: initial; baseline-source: initial; block-size: initial; border-block: initial; border: initial; border-radius: initial; border-collapse: initial; border-end-end-radius: initial; border-end-start-radius: initial; border-inline: initial; border-shape: initial; border-start-end-radius: initial; border-start-start-radius: initial; bottom: initial; box-decoration-break: initial; box-shadow: initial; box-sizing: initial; break-after: initial; break-before: initial; break-inside: initial; buffered-rendering: initial; caption-side: initial; caret-animation: initial; caret-color: initial; caret-shape: initial; clear: initial; clip: initial; clip-path: initial; clip-rule: initial; color-interpolation: initial; color-interpolation-filters: initial; color-rendering: initial; columns: initial; column-fill: initial; gap: initial; rule-break: initial; rule: initial; rule-inset: initial; rule-visibility-items: initial; column-span: initial; contain: initial; contain-intrinsic-block-size: initial; contain-intrinsic-size: initial; contain-intrinsic-inline-size: initial; container: initial; content: initial; content-visibility: initial; corner-shape: initial; corner-block-end-shape: initial; corner-block-start-shape: initial; counter-increment: initial; counter-reset: initial; counter-set: initial; cursor: initial; cx: initial; cy: initial; d: initial; display: initial; dominant-baseline: initial; dynamic-range-limit: initial; empty-cells: initial; field-sizing: initial; fill: initial; fill-opacity: initial; fill-rule: initial; filter: initial; flex: initial; flex-flow: initial; flex-line-count: initial; float: initial; flood-color: initial; flood-opacity: initial; frame-sizing: initial; grid: initial; grid-area: initial; hyphenate-character: initial; hyphenate-limit-chars: initial; hyphens: initial; image-orientation: initial; image-rendering: initial; initial-letter: initial; inline-size: initial; inset-block: initial; inset-inline: initial; interactivity: initial; interest-delay: initial; interpolate-size: initial; isolation: initial; letter-spacing: initial; lighting-color: initial; line-break: initial; list-style: initial; margin-block: initial; margin: initial; margin-inline: initial; margin-trim: initial; marker: initial; mask: initial; mask-type: initial; math-shift: initial; math-style: initial; max-block-size: initial; max-height: initial; max-inline-size: initial; max-width: initial; min-block-size: initial; min-height: initial; min-inline-size: initial; min-width: initial; mix-blend-mode: initial; object-fit: initial; object-position: initial; object-view-box: initial; offset: initial; opacity: initial; order: initial; orphans: initial; outline: initial; outline-offset: initial; overflow-anchor: initial; overflow-block: initial; overflow-clip-margin: initial; overflow-inline: initial; overflow-wrap: initial; overflow: initial; overlay: initial; overscroll-behavior-block: initial; overscroll-behavior-inline: initial; overscroll-behavior: initial; padding-block: initial; padding: initial; padding-inline: initial; page: initial; page-margin-safety: initial; page-orientation: initial; paint-order: initial; perspective: initial; perspective-origin: initial; pointer-events: initial; position-try: initial; position-visibility: initial; print-color-adjust: initial; quotes: initial; r: initial; reading-flow: initial; reading-order: initial; resize: initial; right: initial; rotate: initial; ruby-align: initial; ruby-overhang: initial; ruby-position: initial; rule-overlap: initial; rx: initial; ry: initial; scale: initial; scroll-axis-lock: initial; scroll-behavior: initial; scroll-initial-target: initial; scroll-margin-block: initial; scroll-margin: initial; scroll-margin-inline: initial; scroll-marker-group: initial; scroll-padding-block: initial; scroll-padding: initial; scroll-padding-inline: initial; scroll-snap-align: initial; scroll-snap-stop: initial; scroll-snap-type: initial; scroll-target-group: initial; scroll-timeline: initial; scrollbar-color: initial; scrollbar-gutter: initial; scrollbar-width: initial; shape-image-threshold: initial; shape-margin: initial; shape-outside: initial; shape-rendering: initial; size: initial; speak: initial; stop-color: initial; stop-opacity: initial; stroke: initial; stroke-dasharray: initial; stroke-dashoffset: initial; stroke-linecap: initial; stroke-linejoin: initial; stroke-miterlimit: initial; stroke-opacity: initial; stroke-width: initial; tab-size: initial; table-layout: initial; text-align: initial; text-align-last: initial; text-anchor: initial; text-autospace: initial; text-box: initial; text-combine-upright: initial; text-decoration: initial; text-decoration-inset: initial; text-decoration-skip-ink: initial; text-emphasis: initial; text-emphasis-position: initial; text-fit: initial; text-indent: initial; text-justify: initial; text-overflow: initial; text-shadow: initial; text-transform: initial; text-underline-offset: initial; text-underline-position: initial; text-wrap: initial; timeline-scope: initial; timeline-trigger: initial; touch-action: initial; transform: initial; transform-box: initial; transform-origin: initial; transform-style: initial; transition: initial; translate: initial; trigger-scope: initial; user-select: initial; vector-effect: initial; vertical-align: initial; view-timeline: initial; view-transition-class: initial; view-transition-group: initial; view-transition-name: initial; view-transition-scope: initial; visibility: initial; border-spacing: initial; -webkit-box-align: initial; -webkit-box-decoration-break: initial; -webkit-box-direction: initial; -webkit-box-flex: initial; -webkit-box-ordinal-group: initial; -webkit-box-orient: initial; -webkit-box-pack: initial; -webkit-box-reflect: initial; -webkit-line-break: initial; -webkit-line-clamp: initial; -webkit-mask-box-image: initial; -webkit-rtl-ordering: initial; -webkit-ruby-position: initial; -webkit-tap-highlight-color: initial; -webkit-text-combine: initial; -webkit-text-decorations-in-effect: initial; -webkit-text-fill-color: initial; -webkit-text-security: initial; -webkit-text-stroke: initial; -webkit-user-drag: initial; white-space-collapse: initial; widows: initial; will-change: initial; window-drag: initial; word-break: initial; word-spacing: initial; x: initial; y: initial; position: fixed; top: 0px; left: 0px; width: 0px; height: 0px; z-index: 2147483646;"></div><div id="__everbee_pill_host" style="color-scheme: initial; forced-color-adjust: initial; math-depth: initial; position-anchor: initial; text-size-adjust: initial; appearance: initial; color: initial; font: initial; font-palette: initial; font-synthesis: initial; position-area: initial; text-orientation: initial; text-rendering: initial; text-spacing-trim: initial; -webkit-font-smoothing: initial; -webkit-locale: initial; -webkit-text-orientation: initial; -webkit-writing-mode: initial; writing-mode: initial; zoom: initial; accent-color: initial; place-content: initial; place-items: initial; place-self: initial; alignment-baseline: initial; anchor-name: initial; anchor-scope: initial; animation-composition: initial; animation: initial; animation-trigger: initial; app-region: initial; aspect-ratio: initial; backdrop-filter: initial; backface-visibility: initial; background: initial; background-blend-mode: initial; baseline-shift: initial; baseline-source: initial; block-size: initial; border-block: initial; border: initial; border-radius: initial; border-collapse: initial; border-end-end-radius: initial; border-end-start-radius: initial; border-inline: initial; border-shape: initial; border-start-end-radius: initial; border-start-start-radius: initial; bottom: initial; box-decoration-break: initial; box-shadow: initial; box-sizing: initial; break-after: initial; break-before: initial; break-inside: initial; buffered-rendering: initial; caption-side: initial; caret-animation: initial; caret-color: initial; caret-shape: initial; clear: initial; clip: initial; clip-path: initial; clip-rule: initial; color-interpolation: initial; color-interpolation-filters: initial; color-rendering: initial; columns: initial; column-fill: initial; gap: initial; rule-break: initial; rule: initial; rule-inset: initial; rule-visibility-items: initial; column-span: initial; contain: initial; contain-intrinsic-block-size: initial; contain-intrinsic-size: initial; contain-intrinsic-inline-size: initial; container: initial; content: initial; content-visibility: initial; corner-shape: initial; corner-block-end-shape: initial; corner-block-start-shape: initial; counter-increment: initial; counter-reset: initial; counter-set: initial; cursor: initial; cx: initial; cy: initial; d: initial; display: initial; dominant-baseline: initial; dynamic-range-limit: initial; empty-cells: initial; field-sizing: initial; fill: initial; fill-opacity: initial; fill-rule: initial; filter: initial; flex: initial; flex-flow: initial; flex-line-count: initial; float: initial; flood-color: initial; flood-opacity: initial; frame-sizing: initial; grid: initial; grid-area: initial; hyphenate-character: initial; hyphenate-limit-chars: initial; hyphens: initial; image-orientation: initial; image-rendering: initial; initial-letter: initial; inline-size: initial; inset-block: initial; inset-inline: initial; interactivity: initial; interest-delay: initial; interpolate-size: initial; isolation: initial; letter-spacing: initial; lighting-color: initial; line-break: initial; list-style: initial; margin-block: initial; margin: initial; margin-inline: initial; margin-trim: initial; marker: initial; mask: initial; mask-type: initial; math-shift: initial; math-style: initial; max-block-size: initial; max-height: initial; max-inline-size: initial; max-width: initial; min-block-size: initial; min-height: initial; min-inline-size: initial; min-width: initial; mix-blend-mode: initial; object-fit: initial; object-position: initial; object-view-box: initial; offset: initial; opacity: initial; order: initial; orphans: initial; outline: initial; outline-offset: initial; overflow-anchor: initial; overflow-block: initial; overflow-clip-margin: initial; overflow-inline: initial; overflow-wrap: initial; overflow: initial; overlay: initial; overscroll-behavior-block: initial; overscroll-behavior-inline: initial; overscroll-behavior: initial; padding-block: initial; padding: initial; padding-inline: initial; page: initial; page-margin-safety: initial; page-orientation: initial; paint-order: initial; perspective: initial; perspective-origin: initial; pointer-events: initial; position-try: initial; position-visibility: initial; print-color-adjust: initial; quotes: initial; r: initial; reading-flow: initial; reading-order: initial; resize: initial; right: initial; rotate: initial; ruby-align: initial; ruby-overhang: initial; ruby-position: initial; rule-overlap: initial; rx: initial; ry: initial; scale: initial; scroll-axis-lock: initial; scroll-behavior: initial; scroll-initial-target: initial; scroll-margin-block: initial; scroll-margin: initial; scroll-margin-inline: initial; scroll-marker-group: initial; scroll-padding-block: initial; scroll-padding: initial; scroll-padding-inline: initial; scroll-snap-align: initial; scroll-snap-stop: initial; scroll-snap-type: initial; scroll-target-group: initial; scroll-timeline: initial; scrollbar-color: initial; scrollbar-gutter: initial; scrollbar-width: initial; shape-image-threshold: initial; shape-margin: initial; shape-outside: initial; shape-rendering: initial; size: initial; speak: initial; stop-color: initial; stop-opacity: initial; stroke: initial; stroke-dasharray: initial; stroke-dashoffset: initial; stroke-linecap: initial; stroke-linejoin: initial; stroke-miterlimit: initial; stroke-opacity: initial; stroke-width: initial; tab-size: initial; table-layout: initial; text-align: initial; text-align-last: initial; text-anchor: initial; text-autospace: initial; text-box: initial; text-combine-upright: initial; text-decoration: initial; text-decoration-inset: initial; text-decoration-skip-ink: initial; text-emphasis: initial; text-emphasis-position: initial; text-fit: initial; text-indent: initial; text-justify: initial; text-overflow: initial; text-shadow: initial; text-transform: initial; text-underline-offset: initial; text-underline-position: initial; text-wrap: initial; timeline-scope: initial; timeline-trigger: initial; touch-action: initial; transform: initial; transform-box: initial; transform-origin: initial; transform-style: initial; transition: initial; translate: initial; trigger-scope: initial; user-select: initial; vector-effect: initial; vertical-align: initial; view-timeline: initial; view-transition-class: initial; view-transition-group: initial; view-transition-name: initial; view-transition-scope: initial; visibility: initial; border-spacing: initial; -webkit-box-align: initial; -webkit-box-decoration-break: initial; -webkit-box-direction: initial; -webkit-box-flex: initial; -webkit-box-ordinal-group: initial; -webkit-box-orient: initial; -webkit-box-pack: initial; -webkit-box-reflect: initial; -webkit-line-break: initial; -webkit-line-clamp: initial; -webkit-mask-box-image: initial; -webkit-rtl-ordering: initial; -webkit-ruby-position: initial; -webkit-tap-highlight-color: initial; -webkit-text-combine: initial; -webkit-text-decorations-in-effect: initial; -webkit-text-fill-color: initial; -webkit-text-security: initial; -webkit-text-stroke: initial; -webkit-user-drag: initial; white-space-collapse: initial; widows: initial; will-change: initial; window-drag: initial; word-break: initial; word-spacing: initial; x: initial; y: initial; position: fixed; top: 0px; left: 0px; width: 0px; height: 0px; z-index: 2147483646;"></div></body></html>
